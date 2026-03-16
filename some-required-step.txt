@@ -1,0 +1,26 @@
+1st. uv init .
+2nd. uv add fastmcp
+3rd. Activate Environemt
+4th. Write a code and save it
+5th. 
+    5.1: Run it: uv run main.py or fastmcp run main.py --transport http --host 0.0.0.0 --port 8000
+    5.2: Test server: uv run fastmcp dev inspector main.py
+6th. Add with you github:
+    6.1: First make a new repo in github
+    6.2: In VS code terminal:
+        - a: git init
+        - b: git status
+        - c: git add .
+        - d: git commit -m "Your Messages"
+        - e: git remote add origin URL_OF_YOUR_NEW_REPO
+        - f: git push origin main
+
+7th: Now devploy your code in fastmcp cloude:
+    7.1: Connect with your git repo.
+    7.2: Set endpoint like which is main file, run first.
+    7.3: Create, and after 6 to 8 minutes you get a link.
+
+8th: You have to add this link with your claude desktop.
+9th: We have to make our code python async await features.
+10th: uv add aiosqlite
+11th: Using Proxy: uv run fastmcp install claude-desktop proxy.py
